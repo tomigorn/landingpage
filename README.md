@@ -39,7 +39,7 @@ docker compose restart      # after editing nginx config
 
 The Traefik route lives at
 `/home/pi/Projects/Docker/Traefik/traefik/dynamic/home.yml` (Traefik watches the folder and
-reloads automatically). Network: `traefik_home`, shared only with Traefik (defined in its compose).
+reloads automatically). Network: `traefik_home` (fixed IP `10.24.22.2`), shared only with Traefik (defined in its compose).
 
 ## ⚠️ One manual step for public access (`home.holy-grail.ch`)
 
