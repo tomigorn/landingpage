@@ -1,6 +1,6 @@
 # Homelab landing page
 
-> **Retired 2026-12-20.** `holy-grail.ch` now redirects to the SSO login (`sso.holy-grail.ch`), whose dashboard lists every app. The `homelab-dashboard` container and its Traefik route `home.yml` are removed; the rest of this README is history. Spec: `HomeLab-FastPi` `docs/specs/home-decommission.md`.
+> **Retired 2026-12-20.** `holy-grail.ch` now redirects to the SSO login (`sso.holy-grail.ch`), whose dashboard lists every app. The `homelab-dashboard` container and its Traefik route `home.yml` are removed; the rest of this README is history. Spec: `HomeLab-FastPi` `docs/specs/archive/home-decommission.md`.
 
 A clean, mobile-first landing page for the homelab. Lists the web UI of every container
 and switches links between **Home** (direct LAN) and **Away** (public / VPN) with a manual
